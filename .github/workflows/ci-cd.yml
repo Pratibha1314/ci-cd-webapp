@@ -1,0 +1,25 @@
+name: CI-CD-Pipeline
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v3
+
+      - name: Simulate AWS CodeBuild
+        run: |
+          echo "Running Build..."
+          echo "Installing dependencies..."
+          echo "Build successful!"
+
+      - name: Simulate Deployment
+        run: |
+          echo "Deploying website..."
+          echo "Deployment successful!"
+
